@@ -45,3 +45,20 @@ L.marker([33.66031755954206, 130.44431083094696], { icon: whiteIcon }).addTo(map
 L.marker([33.65007702910026, 130.44021619733013], { icon: pinkIcon }).addTo(map).bindPopup('こんにちは！');
 L.marker([33.67526585625715, 130.4413919174521], { icon: yellowIcon }).addTo(map).bindPopup('こんにちは！');
 
+const circle = L.circle([33.66031755954206, 130.44431083094696], {
+  color: 'white', //円の輪郭線の色
+  fillColor: 'rgba(51, 175, 232, 1)', //円の塗りつぶしの色
+  fillOpacity: 0.3, //塗りつぶしの不透明度
+  radius: 500 //半径、メートルで指定
+}).addTo(map);
+
+// 多角形の表示
+const polygon = L.polygon([
+  [33.66031755954206, 130.44431083094696],
+  [33.65007702910026, 130.44021619733013],
+  [33.67526585625715, 130.4413919174521]
+], {
+  color: 'red',
+  fillColor: 'rgba(231, 218, 37, 1)',
+  fillOpacity: 0.3
+}).addTo(map);
